@@ -1,4 +1,4 @@
-This may look intimidating, but in reality it's quite simple! Just follow these steps:
+*This may look intimidating, but in reality it's quite simple! Just follow these steps:*
 
 ### Get Writing Permissions
 Make sure you are a collaborator for the GitHub project. Just ask someone on the admin team to help you with this.
