@@ -15,7 +15,7 @@ Always add the following snippet to the top of your post, where title is the tit
 ```markdown
 ---
 layout: post
-title: Some awesome title
+title: Some Awesome Title
 ---
 ```
 
