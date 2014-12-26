@@ -29,6 +29,9 @@ In the end it should look something like this:
 Now just click "Commit new file". That's it!
 
 ### Advanced Stuff
-You can upload images to the `images/` folder and reference them in your post like so: `![image hover text](/images/image-name.jpg)`. The ideal image width is 1300 pixels.
+The easiest way to add images is to upload them to [imgur](http://imgur.com/). The copy the **direct link** and format it like this in your post:
+```markdown
+![image description](http://i.imgur.com/some-direct-link.png)
+```
 
-If you're unfamiliar with Git, it may be difficult to know how to add images. We're trying to find a easy way to solve this problem.
+Make sure to keep a backup of the image somewhere safe, just in case imgur goes down!
