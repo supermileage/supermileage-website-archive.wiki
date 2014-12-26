@@ -29,4 +29,4 @@ In the end it should look something like this:
 Now just click "Commit new file". That's it!
 
 ### Advanced Stuff
-You can upload images to the `images/` folder and reference them in your post like so: `![image hover text](/images/image-name.jpg)`. The ideal image width is 1140 pixels.
+You can upload images to the `images/` folder and reference them in your post like so: `![image hover text](/images/image-name.jpg)`. The ideal image width is 1300 pixels.
