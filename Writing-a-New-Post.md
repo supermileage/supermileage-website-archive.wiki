@@ -35,3 +35,5 @@ The easiest way to add images is to upload them to [imgur](http://imgur.com/). T
 ```
 
 Make sure to keep a backup of the image somewhere safe, just in case imgur goes down!
+
+Ideally one would upload images to the `images/` folder in the repository, but this is non-trivial if you don't know how to use Git. If you do, please do!
