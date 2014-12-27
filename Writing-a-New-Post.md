@@ -19,7 +19,7 @@ title: Some Awesome Title
 ---
 ```
 
-Leave an empty line after this and start writing your post! We are using Markdown to format our posts, which might seem a bit intimidating but it's actually very simple. You can check [this reference](https://daringfireball.net/projects/markdown/basics) as a guide, or just start writing plain text. You can test what you've written with the "Preview" button.
+Leave an empty line after this and start writing your post! We are using Markdown to format our posts, which might seem a bit intimidating but it's actually very simple. You can check [this reference](https://daringfireball.net/projects/markdown/basics) as a guide, or just [look at some examples](http://www.markitdown.net/markdown). You can test what you've written with the "Preview" button.
 
 ### 4. Publish your Post
 In the end it should look something like this:
