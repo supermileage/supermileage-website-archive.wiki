@@ -38,3 +38,8 @@ The easiest way to add images is to upload them to [imgur](http://imgur.com/). T
 Make sure to keep a backup of the image somewhere safe, just in case imgur goes down!
 
 Ideally one would upload images to the `images/` folder in the repository, but this is non-trivial if you don't know how to use Git. If you do, please do!
+
+### Editing a Post (or Page)
+If you're editing a page, go to the [main page of the project](https://github.com/supermileage/supermileage.github.io). If you're editing a post, go to the [_posts folder](https://github.com/supermileage/supermileage.github.io/tree/master/_posts).
+
+Click on the file you want to edit. They're usually named pretty logically and should end in `.md` which is a Markdown file. Click the big "Edit" button at the top and edit away.
