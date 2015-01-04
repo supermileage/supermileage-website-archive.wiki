@@ -4,7 +4,7 @@
 First [create a GitHub account](https://github.com/join) if you don't already have one. Then make sure you are a collaborator for this GitHub project. Just ask someone on the admin team to help you with this.
 
 ### 2. Create a New Post
-Navigate [here](https://github.com/supermileage/supermileage.github.io/tree/master/_posts) and click the `+` sign to create a new file.
+Navigate [here](https://github.com/supermileage/supermileage.github.io/tree/master/_posts) and click the `+` sign to create a new file. Make sure you are in the `_posts/` folder!
 
 ![plus sign](http://supermileage.github.io/images/readme-new-file.png)
 
