@@ -8,7 +8,7 @@ Navigate [here](https://github.com/supermileage/supermileage.github.io/tree/mast
 
 ![plus sign](http://supermileage.github.io/images/readme-new-file.png)
 
-Name your file according to the [Jekyll post naming format](http://jekyllrb.com/docs/posts/#creating-post-files). The basic naming format is `YEAR-MONTH-DAY-title.md`. The title can be multiple words separated by dashes. Use leading zeros in the date when appropriate!
+Name your file according to the [Jekyll post naming format](http://jekyllrb.com/docs/posts/#creating-post-files). The basic naming format is `YYYY-MM-DD-title.md`. The title can be multiple words separated by dashes. Use leading zeros in the date when appropriate!
 
 ### 3. Add Content to your Post
 Always add the following snippet to the top of your post, where title is the title of your post (doesn't necessarily have to match the one in the filename):
