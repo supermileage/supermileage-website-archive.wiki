@@ -1,1 +1,1 @@
-**[Writing a New Post](https://github.com/supermileage/supermileage.github.io/wiki/Writing-a-New-Post)** :back: you are probably looking for this :)
+**[Writing a New Post](https://github.com/supermileage/supermileage.github.io/wiki/Writing-a-New-Post)** &emsp; :back: &emsp; you are probably looking for this :)
