@@ -1,1 +1,1 @@
-**[Writing a New Post](https://github.com/supermileage/supermileage.github.io/wiki/Writing-a-New-Post)**
+**[Writing a New Post](https://github.com/supermileage/supermileage.github.io/wiki/Writing-a-New-Post)** :arrow_left: you are probably looking for this :)
