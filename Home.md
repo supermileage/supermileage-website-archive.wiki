@@ -1,1 +1,1 @@
-Welcome to the supermileage.github.io wiki!
+# [Writing a New Post](https://github.com/supermileage/supermileage.github.io/wiki/Writing-a-New-Post)
