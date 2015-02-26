@@ -36,7 +36,7 @@ Click on the file you want to edit. They're usually named pretty logically and s
 
 ### Advanced Stuff
 #### Images
-The easiest way to add images is to upload them to [imgur](http://imgur.com/). The copy the **direct link** and format it like this in your post:
+The easiest way to add images is to upload them to [imgur](http://imgur.com/). Then copy the **direct link** and format it like this in your post:
 ```markdown
 ![image description](http://i.imgur.com/some-direct-link.png)
 ```
