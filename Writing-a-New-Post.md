@@ -40,6 +40,7 @@ The easiest way to add images is to upload them to [imgur](http://imgur.com/). T
 ```markdown
 ![image description](http://i.imgur.com/some-direct-link.png)
 ```
+*Notice the sneaky exclamation mark at the start. This differentiates an image from a normal link.*
 
 Make sure to keep a backup of the image somewhere safe, just in case imgur goes down!
 
